@@ -166,7 +166,7 @@ const Accessories = () => {
                 <h1 className="text-[42px] md:text-[60px] font-extrabold">
                   Accessories
                 </h1>
-
+      
               </div>
 
               <p className="text-[15px] md:text-[17px] mt-2 text-white/90">
